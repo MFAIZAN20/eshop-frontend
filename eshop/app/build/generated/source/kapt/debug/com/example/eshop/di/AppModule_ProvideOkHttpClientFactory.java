@@ -1,0 +1,55 @@
+package com.example.eshop.di;
+
+import dagger.internal.DaggerGenerated;
+import dagger.internal.Factory;
+import dagger.internal.Preconditions;
+import dagger.internal.QualifierMetadata;
+import dagger.internal.ScopeMetadata;
+import javax.annotation.processing.Generated;
+import javax.inject.Provider;
+import okhttp3.Interceptor;
+import okhttp3.OkHttpClient;
+import okhttp3.logging.HttpLoggingInterceptor;
+
+@ScopeMetadata("javax.inject.Singleton")
+@QualifierMetadata
+@DaggerGenerated
+@Generated(
+    value = "dagger.internal.codegen.ComponentProcessor",
+    comments = "https://dagger.dev"
+)
+@SuppressWarnings({
+    "unchecked",
+    "rawtypes",
+    "KotlinInternal",
+    "KotlinInternalInJava",
+    "cast"
+})
+public final class AppModule_ProvideOkHttpClientFactory implements Factory<OkHttpClient> {
+  private final Provider<HttpLoggingInterceptor> loggingInterceptorProvider;
+
+  private final Provider<Interceptor> authInterceptorProvider;
+
+  public AppModule_ProvideOkHttpClientFactory(
+      Provider<HttpLoggingInterceptor> loggingInterceptorProvider,
+      Provider<Interceptor> authInterceptorProvider) {
+    this.loggingInterceptorProvider = loggingInterceptorProvider;
+    this.authInterceptorProvider = authInterceptorProvider;
+  }
+
+  @Override
+  public OkHttpClient get() {
+    return provideOkHttpClient(loggingInterceptorProvider.get(), authInterceptorProvider.get());
+  }
+
+  public static AppModule_ProvideOkHttpClientFactory create(
+      Provider<HttpLoggingInterceptor> loggingInterceptorProvider,
+      Provider<Interceptor> authInterceptorProvider) {
+    return new AppModule_ProvideOkHttpClientFactory(loggingInterceptorProvider, authInterceptorProvider);
+  }
+
+  public static OkHttpClient provideOkHttpClient(HttpLoggingInterceptor loggingInterceptor,
+      Interceptor authInterceptor) {
+    return Preconditions.checkNotNullFromProvides(AppModule.INSTANCE.provideOkHttpClient(loggingInterceptor, authInterceptor));
+  }
+}

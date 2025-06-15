@@ -1,0 +1,28 @@
+package com.example.eshop.data.repository;
+
+@javax.inject.Singleton()
+@kotlin.Metadata(mv = {1, 9, 0}, k = 1, xi = 48, d1 = {"\u0000p\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\"\n\u0000\n\u0002\u0010\u0006\n\u0002\b\u0006\n\u0002\u0010\u0007\n\u0002\b\u0004\b\u0007\u0018\u00002\u00020\u0001B\u001f\b\u0007\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u00a2\u0006\u0002\u0010\bJ\"\u0010\r\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00100\u000f0\u000eH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b\u0011\u0010\u0012J\"\u0010\u0013\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00140\u000f0\u000eH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b\u0015\u0010\u0012J$\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00170\u000e2\u0006\u0010\u0018\u001a\u00020\nH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b\u0019\u0010\u001aJ*\u0010\u001b\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00100\u000f0\u000e2\u0006\u0010\u001c\u001a\u00020\u001dH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b\u001e\u0010\u001fJ*\u0010 \u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020!0\u000f0\u000e2\u0006\u0010\u001c\u001a\u00020\u001dH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b\"\u0010\u001fJ\u0010\u0010#\u001a\n\u0012\u0004\u0012\u00020\u0014\u0018\u00010\u000fH\u0002JX\u0010$\u001a\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00170\u000f0\u000e2\u0006\u0010%\u001a\u00020\n2\u000e\b\u0002\u0010&\u001a\b\u0012\u0004\u0012\u00020\n0\'2\b\b\u0002\u0010(\u001a\u00020)2\b\b\u0002\u0010*\u001a\u00020)2\b\b\u0002\u0010+\u001a\u00020\nH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b,\u0010-J4\u0010.\u001a\b\u0012\u0004\u0012\u00020!0\u000e2\u0006\u0010\u0018\u001a\u00020\n2\u0006\u0010/\u001a\u0002002\u0006\u00101\u001a\u00020\nH\u0086@\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0004\b2\u00103R\u000e\u0010\t\u001a\u00020\nX\u0082D\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\fX\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u0004\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0002\u001a\u00020\u0003X\u0082\u0004\u00a2\u0006\u0002\n\u0000\u0082\u0002\u000b\n\u0002\b!\n\u0005\b\u00a1\u001e0\u0001\u00a8\u00064"}, d2 = {"Lcom/example/eshop/data/repository/StoreRepository;", "", "storeApiService", "Lcom/example/eshop/data/api/StoreApiService;", "productApiService", "Lcom/example/eshop/data/api/ProductApiService;", "sharedPreferences", "Landroid/content/SharedPreferences;", "(Lcom/example/eshop/data/api/StoreApiService;Lcom/example/eshop/data/api/ProductApiService;Landroid/content/SharedPreferences;)V", "cachedStoresKey", "", "gson", "Lcom/google/gson/Gson;", "getAllProducts", "Lkotlin/Result;", "", "Lcom/example/eshop/data/dto/ProductDto;", "getAllProducts-IoAF18A", "(Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "getAllStores", "Lcom/example/eshop/data/dto/StoreDto;", "getAllStores-IoAF18A", "getProductById", "Lcom/example/eshop/data/model/Product;", "productId", "getProductById-gIAlu-s", "(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "getStoreProducts", "storeId", "", "getStoreProducts-gIAlu-s", "(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;", "getStoreReviews", "Lcom/example/eshop/data/dto/ReviewDto;", "getStoreReviews-gIAlu-s", "loadCachedStores", "searchProducts", "query", "categories", "", "minPrice", "", "maxPrice", "sortBy", "searchProducts-hUnOzRk", "(Ljava/lang/String;Ljava/util/Set;DDLjava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "submitReview", "rating", "", "comment", "submitReview-BWLJW6A", "(Ljava/lang/String;FLjava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "app_debug"})
+public final class StoreRepository {
+    @org.jetbrains.annotations.NotNull()
+    private final com.example.eshop.data.api.StoreApiService storeApiService = null;
+    @org.jetbrains.annotations.NotNull()
+    private final com.example.eshop.data.api.ProductApiService productApiService = null;
+    @org.jetbrains.annotations.NotNull()
+    private final android.content.SharedPreferences sharedPreferences = null;
+    @org.jetbrains.annotations.NotNull()
+    private final com.google.gson.Gson gson = null;
+    @org.jetbrains.annotations.NotNull()
+    private final java.lang.String cachedStoresKey = "cached_stores_v1";
+    
+    @javax.inject.Inject()
+    public StoreRepository(@org.jetbrains.annotations.NotNull()
+    com.example.eshop.data.api.StoreApiService storeApiService, @org.jetbrains.annotations.NotNull()
+    com.example.eshop.data.api.ProductApiService productApiService, @org.jetbrains.annotations.NotNull()
+    android.content.SharedPreferences sharedPreferences) {
+        super();
+    }
+    
+    private final java.util.List<com.example.eshop.data.dto.StoreDto> loadCachedStores() {
+        return null;
+    }
+}
